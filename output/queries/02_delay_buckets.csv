@@ -1,0 +1,7 @@
+delay_bucket,orders,avg_review_score,pct_5_star
+1. early 30+ days,2337,4.26,62.8
+2. early 1-29 days,84376,4.3,62.6
+3. on time,1450,4.16,55.5
+4. late 1-7 days,4409,3.19,33.2
+5. late 8-30 days,2909,1.7,6.9
+6. late 30+ days,343,2.03,13.1
