@@ -12,14 +12,15 @@ the chance of a second one at all (2.51% vs 3.04%, p = 0.0096).
 ![Review score by delivery status](output/delivery_vs_review.png)
 
 **Stack:** SQL (SQLite, CTEs, window functions), Python, Pandas, Matplotlib.
-**Scale:** 99,441 orders across 9 relational tables, 96,470 delivered orders with usable dates.
+**Scale:** 99,441 orders across 8 relational tables, 96,470 delivered orders with usable dates.
 
 ---
 
 ## Why this dataset
 
 The Brazilian e-commerce dataset published by Olist is a real marketplace export, not a
-tutorial fixture: ~100k orders, 9 tables, genuine mess (duplicate reviews, missing delivery
+tutorial fixture: ~100k orders, 9 published tables (8 loaded here — the 61 MB geolocation
+file is excluded as unnecessary), genuine mess (duplicate reviews, missing delivery
 timestamps, orders stuck in `unavailable`). It is the closest thing to a production schema
 a student can get without an employer, and it lets the analysis live in SQL rather than in
 a notebook — which is how the job is actually done.
