@@ -1,5 +1,8 @@
 # Olist E-Commerce: What Late Delivery Actually Costs
 
+**[Portfolio write-up →](https://sanakasripathirao.github.io/#work)** · the short version,
+with the decision this supports.
+
 **Question:** Olist promises a delivery date. What happens to the business when an order
 misses it?
 
